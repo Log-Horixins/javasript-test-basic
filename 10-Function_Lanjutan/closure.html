@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Closure</title>
+</head>
+<body>
+<script>
+    
+    function initPengguna(Nama){
+        let umur = 20;
+        return function() {
+            return `Aktif: ${Nama}, ${umur}`;
+        }
+    }
+
+    let hasil = initPengguna("Unna")
+
+    console.log(hasil()) //Cek di console 
+    document.writeln(hasil()) //Cek di Browser
+
+
+</script>
+</body>
+</html>

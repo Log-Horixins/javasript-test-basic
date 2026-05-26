@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Strict Mode</title>
+</head>
+<body>
+<script>
+
+    function useStrictMode(){
+        'use strict'
+        let person = {
+            firstName: "My name is asma"
+        };
+        
+        console.info(person.firstName);
+        document.writeln(person.firstName);
+
+        // Error
+        person2 = {
+            secondName: "Hidup Jokowi"
+        };
+        console.info(person2.secondName)
+    };
+
+    useStrictMode();
+
+</script>
+</body>
+</html>

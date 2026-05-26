@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Function sebagai Value</title>
+</head>
+<body>
+<script>
+
+    function sayHello(name){
+        document.writeln(`<p>Hello ${name}</p>`);
+    }
+
+    sayHello("Asmaul Husna");
+
+    const say = sayHello;
+
+    say("Asmaul Husna");
+
+    function giveMeName(callback){
+        callback("Asmaul Husna"); // sayHello("Asmaul Husna");
+    }
+
+    giveMeName(sayHello)
+    giveMeName(say); // giveMeName(sayHello)
+
+</script>
+</body>
+</html>

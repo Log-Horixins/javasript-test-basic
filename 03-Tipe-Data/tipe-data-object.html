@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipe Data Object</title>
+</head>
+<body>
+<script>
+
+    const pengguna = {
+        nama : "Asmaul Husna",
+        umur: 20,
+        gender: "Perempuan"
+    };
+    console.info(pengguna.nama)
+
+    // ubah property / attribute
+    // person["nama"] = "Asmaul Husna";
+    // person["alamat"] = "Indonesia";
+    // person["umur"] = 20;
+
+    console.info(`Nama : ${pengguna.nama}`);
+    console.info(`Umur : ${pengguna.umur}`);
+    console.info(`Gender : ${pengguna.gender}`);
+
+    console.table(pengguna);
+
+    delete pengguna["umur"];
+
+    console.table(pengguna);
+
+</script>
+</body>
+</html>
